@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countries-info-App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="stlye.css" />
+  </head>
+  
+  <body>
+    <div class="container">
+        <h2>Select a Country</h2>
+        <p>Get info about any country</p>
+        <div class="output">
+            <select name="dropdown" class="dropdown">
+            <option value="Select">Select</option>
+            </select>
+            <div class="info">
+                <h3>info</h3>
+                <img class="country-flag">
+                <div class="details">
+                    <h3 class="country-name"></h3>
+                    <p>Capital: <span class="country-capital"></span></p>
+                    <p>Currency: <span class="country-currency"></span> </p>
+                    <p>Population: <span class="country-population"></span></p>
+                    <p>Region: <span class="country-region"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+   <script src="script.js"></script>
+  </body>
+</html>
